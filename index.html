@@ -1,0 +1,1015 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fundamentos de Programación - Manual Profesional</title>
+    <link rel="stylesheet" href="assets/styles.css">
+    <link rel="shortcut icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' fill='%236366f1'>{'</text></svg>" type="image/svg+xml">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-icon">&lt;/&gt;</span>
+                <span>Fundamentos.Pro</span>
+            </div>
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                <li><a href="#contenido" class="nav-link">Contenido</a></li>
+                <li><a href="#conceptos" class="nav-link">Conceptos Clave</a></li>
+                <li><a href="#recursos" class="nav-link">Recursos</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <h1 class="hero-title">Domina los Fundamentos de la Programación</h1>
+            <p class="hero-subtitle">De principiante a profesional: entiende cómo funciona el código en cualquier lenguaje</p>
+            <a href="#contenido" class="cta-button">Comienza tu aprendizaje</a>
+        </div>
+    </section>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main id="contenido">
+        <section class="intro-section">
+            <div class="container">
+                <h2>¿Por qué es importante entender los fundamentos?</h2>
+                <div class="cards-grid">
+                    <div class="card">
+                        <div class="card-icon">🎯</div>
+                        <h3>Base Sólida</h3>
+                        <p>Aprender el 20% que te permite dominar el 80% de cualquier lenguaje de programación</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">🔄</div>
+                        <h3>Lenguaje Agnóstico</h3>
+                        <p>Los mismos conceptos funcionan en Python, JavaScript, Java, C++ y cualquier lenguaje</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">⚡</div>
+                        <h3>Código Eficiente</h3>
+                        <p>Escribir código profesional y optimizado desde el principio, no repararlo después</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MÓDULO 1: CONCEPTOS BÁSICOS -->
+        <section class="module" id="modulo1">
+            <div class="container">
+                <div class="module-header">
+                    <span class="module-number">01</span>
+                    <h2>Conceptos Fundamentales</h2>
+                </div>
+
+                <div class="content-block">
+                    <h3>¿Qué es la Programación?</h3>
+                    <p>La programación es el arte de dar instrucciones a una máquina en un idioma que comprenda. Un programa es una secuencia ordenada de pasos lógicos que resuelve un problema específico.</p>
+                    <div class="highlight-box">
+                        <strong>Idea clave:</strong> Programar es pensar en pasos secuenciales para resolver un problema, no es magia.
+                    </div>
+                </div>
+
+                <div class="content-block">
+                    <h3>Las Tres Estructuras de Control</h3>
+                    <p>TODO programa, sin excepción, está construido con solo 3 estructuras lógicas:</p>
+                    <div class="structure-grid">
+                        <div class="structure-item">
+                            <h4>1. Secuencia</h4>
+                            <p>Ejecutar instrucciones una tras otra, en orden.</p>
+                            <code class="code-snippet">paso1()
+paso2()
+paso3()</code>
+                        </div>
+                        <div class="structure-item">
+                            <h4>2. Selección (Condicionales)</h4>
+                            <p>Decidir qué hacer según una condición.</p>
+                            <code class="code-snippet">si (condición) {
+  hacer_esto()
+} sino {
+  hacer_aquello()
+}</code>
+                        </div>
+                        <div class="structure-item">
+                            <h4>3. Iteración (Bucles)</h4>
+                            <p>Repetir una acción mientras se cumpla una condición.</p>
+                            <code class="code-snippet">mientras (condición) {
+  hacer_algo()
+  cambiar_estado()
+}</code>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="content-block">
+                    <h3>Variables: El Almacén de Datos</h3>
+                    <p>Una variable es un contenedor con nombre que almacena un valor. Es como una caja etiquetada donde guardas información.</p>
+                    <div class="concept-list">
+                        <div class="concept-item">
+                            <strong>Nombre:</strong> La etiqueta de la caja (debe ser descriptivo)
+                        </div>
+                        <div class="concept-item">
+                            <strong>Tipo:</strong> Qué tipo de dato guarda (número, texto, verdadero/falso, etc.)
+                        </div>
+                        <div class="concept-item">
+                            <strong>Valor:</strong> Lo que está dentro en ese momento
+                        </div>
+                    </div>
+                    <code class="code-snippet">nombre = "Juan"
+edad = 25
+activo = verdadero
+precio = 19.99</code>
+                </div>
+
+                <div class="content-block">
+                    <h3>Tipos de Datos Universales</h3>
+                    <div class="data-types-table">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Tipo</th>
+                                    <th>Descripción</th>
+                                    <th>Ejemplos</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>String/Texto</strong></td>
+                                    <td>Cadena de caracteres</td>
+                                    <td>"Hola", "Juan", "123 Calle Principal"</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Integer/Entero</strong></td>
+                                    <td>Números sin decimales</td>
+                                    <td>5, -3, 1000, 0</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Float/Decimal</strong></td>
+                                    <td>Números con decimales</td>
+                                    <td>3.14, 99.99, -0.5</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Boolean/Lógico</strong></td>
+                                    <td>Verdadero o Falso</td>
+                                    <td>true, false</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Array/Lista</strong></td>
+                                    <td>Colección de elementos</td>
+                                    <td>[1, 2, 3], ["a", "b", "c"]</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Null/Vacío</strong></td>
+                                    <td>Ausencia de valor</td>
+                                    <td>null, nil, undefined</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MÓDULO 2: LÓGICA DE CONTROL -->
+        <section class="module alternate" id="modulo2">
+            <div class="container">
+                <div class="module-header">
+                    <span class="module-number">02</span>
+                    <h2>Lógica de Control</h2>
+                </div>
+
+                <div class="content-block">
+                    <h3>Condicionales: Tomar Decisiones</h3>
+                    <p>Los condicionales permiten que tu programa ejecute diferentes acciones según se cumpla o no una condición.</p>
+                    
+                    <div class="logic-explanation">
+                        <h4>Operadores de Comparación</h4>
+                        <code class="code-snippet">== (igual a)
+!= (no igual a)
+> (mayor que)
+< (menor que)
+>= (mayor o igual a)
+<= (menor o igual a)</code>
+                    </div>
+
+                    <div class="logic-explanation">
+                        <h4>Operadores Lógicos</h4>
+                        <code class="code-snippet">Y (AND) - ambas condiciones deben ser verdaderas
+O (OR) - al menos una debe ser verdadera
+NO (NOT) - invierte el resultado</code>
+                    </div>
+
+                    <div class="example-block">
+                        <h4>Ejemplo Práctico: Validar edad</h4>
+                        <code class="code-snippet">edad = 18
+
+si (edad >= 18) {
+  permitir_acceso = verdadero
+  mostrar("Acceso permitido")
+} sino {
+  permitir_acceso = falso
+  mostrar("Debes tener 18 años")
+}</code>
+                    </div>
+                </div>
+
+                <div class="content-block">
+                    <h3>Bucles: Repetir Acciones</h3>
+                    <p>Los bucles ejecutan un bloque de código múltiples veces sin escribir el código repetidamente.</p>
+
+                    <div class="loop-types">
+                        <div class="loop-type">
+                            <h4>Bucle MIENTRAS</h4>
+                            <p>Repite mientras una condición sea verdadera</p>
+                            <code class="code-snippet">contador = 0
+mientras (contador < 5) {
+  mostrar(contador)
+  contador = contador + 1
+}</code>
+                        </div>
+
+                        <div class="loop-type">
+                            <h4>Bucle PARA</h4>
+                            <p>Repite un número específico de veces</p>
+                            <code class="code-snippet">para (i = 0; i < 5; i = i + 1) {
+  mostrar(i)
+}</code>
+                        </div>
+
+                        <div class="loop-type">
+                            <h4>Bucle PARA CADA</h4>
+                            <p>Itera sobre elementos de una colección</p>
+                            <code class="code-snippet">numeros = [1, 2, 3, 4, 5]
+para cada numero en numeros {
+  mostrar(numero)
+}</code>
+                        </div>
+                    </div>
+
+                    <div class="highlight-box">
+                        <strong>⚠️ Cuidado:</strong> Los bucles infinitos ocurren cuando la condición nunca se hace falsa. Siempre asegúrate de que haya una forma de salir.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MÓDULO 3: FUNCIONES -->
+        <section class="module" id="modulo3">
+            <div class="container">
+                <div class="module-header">
+                    <span class="module-number">03</span>
+                    <h2>Funciones y Modularidad</h2>
+                </div>
+
+                <div class="content-block">
+                    <h3>¿Qué es una Función?</h3>
+                    <p>Una función es un bloque reutilizable de código que realiza una tarea específica. Es como una máquina que toma entradas, hace algo con ellas, y devuelve un resultado.</p>
+                    
+                    <div class="highlight-box">
+                        <strong>Ventaja:</strong> Escribe una sola vez, usa mil veces. Código limpio, mantenible y profesional.
+                    </div>
+
+                    <div class="function-anatomy">
+                        <h4>Anatomía de una Función</h4>
+                        <code class="code-snippet">función sumar(numero1, numero2) {
+  resultado = numero1 + numero2
+  devolver resultado
+}
+
+// Usar la función
+suma = sumar(5, 3)
+mostrar(suma)  // Muestra: 8</code>
+                        <div class="anatomy-labels">
+                            <p><strong>Nombre:</strong> sumar - Lo que la función hace</p>
+                            <p><strong>Parámetros:</strong> numero1, numero2 - Lo que recibe</p>
+                            <p><strong>Cuerpo:</strong> El código que ejecuta</p>
+                            <p><strong>Retorno:</strong> Lo que devuelve después de ejecutarse</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="content-block">
+                    <h3>Principios Clave de Funciones</h3>
+                    <div class="principles">
+                        <div class="principle">
+                            <h4>🎯 Responsabilidad Única</h4>
+                            <p>Una función debe hacer UNA SOLA COSA bien. Si hace varias cosas, divídela.</p>
+                        </div>
+                        <div class="principle">
+                            <h4>📝 Nombres Descriptivos</h4>
+                            <p>El nombre debe explicar claramente qué hace. Ej: <code>calcularPromedio()</code> no <code>calc()</code></p>
+                        </div>
+                        <div class="principle">
+                            <h4>🔄 Reutilización</h4>
+                            <p>Escribe funciones genéricas que puedas usar en diferentes contextos.</p>
+                        </div>
+                        <div class="principle">
+                            <h4>📊 Parámetros Mínimos</h4>
+                            <p>Fewer parámetros = función más simple. Si necesitas muchos, considera una estructura.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="content-block">
+                    <h3>Ejemplos Prácticos</h3>
+                    
+                    <div class="example-block">
+                        <h4>Función: Validar Email</h4>
+                        <code class="code-snippet">función esEmailValido(email) {
+  si (email contiene "@" Y email contiene ".") {
+    devolver verdadero
+  }
+  devolver falso
+}
+
+// Uso
+si (esEmailValido("usuario@ejemplo.com")) {
+  mostrar("Email válido")
+}</code>
+                    </div>
+
+                    <div class="example-block">
+                        <h4>Función: Calcular Descuento</h4>
+                        <code class="code-snippet">función aplicarDescuento(precio, porcentaje) {
+  descuento = precio * (porcentaje / 100)
+  precioFinal = precio - descuento
+  devolver precioFinal
+}
+
+// Uso
+precioConDescuento = aplicarDescuento(100, 20)
+mostrar(precioConDescuento)  // Muestra: 80</code>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MÓDULO 4: ESTRUCTURAS DE DATOS -->
+        <section class="module alternate" id="modulo4">
+            <div class="container">
+                <div class="module-header">
+                    <span class="module-number">04</span>
+                    <h2>Estructuras de Datos</h2>
+                </div>
+
+                <div class="content-block">
+                    <h3>Arrays/Listas: Colecciones Ordenadas</h3>
+                    <p>Un array es una colección de elementos del mismo tipo, accesibles por posición (índice).</p>
+                    
+                    <div class="structure-example">
+                        <h4>Creación y Acceso</h4>
+                        <code class="code-snippet">// Crear un array
+numeros = [10, 20, 30, 40, 50]
+
+// Acceder a elementos (el índice comienza en 0)
+primero = numeros[0]        // 10
+segundo = numeros[1]        // 20
+ultimo = numeros[4]         // 50
+
+// Modificar un elemento
+numeros[2] = 35             // Ahora es [10, 20, 35, 40, 50]
+
+// Añadir elementos
+numeros.agregar(60)         // [10, 20, 35, 40, 50, 60]
+
+// Longitud del array
+tamaño = numeros.longitud   // 6</code>
+                    </div>
+
+                    <div class="highlight-box">
+                        <strong>Importante:</strong> Los índices comienzan en 0, no en 1. El primer elemento está en la posición 0.
+                    </div>
+                </div>
+
+                <div class="content-block">
+                    <h3>Objetos/Diccionarios: Pares Clave-Valor</h3>
+                    <p>Un objeto almacena datos relacionados bajo un nombre único, accesibles por clave (nombre).</p>
+
+                    <div class="structure-example">
+                        <h4>Creación y Uso</h4>
+                        <code class="code-snippet">// Crear un objeto
+usuario = {
+  nombre: "Juan",
+  edad: 28,
+  email: "juan@ejemplo.com",
+  activo: verdadero
+}
+
+// Acceder a propiedades
+mostrar(usuario.nombre)          // Juan
+mostrar(usuario["edad"])         // 28
+
+// Modificar propiedades
+usuario.edad = 29
+usuario.ciudad = "Madrid"        // Añadir nueva propiedad
+
+// Verificar si existe una propiedad
+si (usuario.telefono existe) {
+  mostrar(usuario.telefono)
+}</code>
+                    </div>
+                </div>
+
+                <div class="content-block">
+                    <h3>Comparación: Arrays vs Objetos</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Aspecto</th>
+                                <th>Array</th>
+                                <th>Objeto</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Acceso</td>
+                                <td>Por índice numérico</td>
+                                <td>Por clave (nombre)</td>
+                            </tr>
+                            <tr>
+                                <td>Orden</td>
+                                <td>Importante y preservado</td>
+                                <td>No garantizado</td>
+                            </tr>
+                            <tr>
+                                <td>Uso</td>
+                                <td>Listas, colecciones homogéneas</td>
+                                <td>Registros, configuración</td>
+                            </tr>
+                            <tr>
+                                <td>Iteración</td>
+                                <td>Fácil con índices</td>
+                                <td>Por claves</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- MÓDULO 5: CONCEPTO CLAVE -->
+        <section class="module" id="conceptos">
+            <div class="container">
+                <div class="module-header">
+                    <span class="module-number">05</span>
+                    <h2>El Algoritmo: El Corazón de la Programación</h2>
+                </div>
+
+                <div class="content-block">
+                    <h3>¿Qué es un Algoritmo?</h3>
+                    <p>Un algoritmo es una serie de pasos ordenados que resuelven un problema. No es código específico, es la lógica pura.</p>
+                    
+                    <div class="highlight-box">
+                        <strong>Analogía:</strong> Si la programación es cocinar, el algoritmo es la receta y el código es hacerla en tu cocina específica.
+                    </div>
+
+                    <div class="algorithm-example">
+                        <h4>Ejemplo: Algoritmo para encontrar el número mayor</h4>
+                        <div class="algorithm-steps">
+                            <div class="step">
+                                <span class="step-number">1</span>
+                                <p>Toma el primer número como el "mayor actual"</p>
+                            </div>
+                            <div class="step">
+                                <span class="step-number">2</span>
+                                <p>Para cada número restante en la lista:</p>
+                            </div>
+                            <div class="step">
+                                <span class="step-number">3</span>
+                                <p>Si es mayor que "mayor actual", actualiza "mayor actual"</p>
+                            </div>
+                            <div class="step">
+                                <span class="step-number">4</span>
+                                <p>Al terminar, devuelve "mayor actual"</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="code-comparison">
+                        <h4>El mismo algoritmo en diferentes lenguajes</h4>
+                        <div class="comparison-tabs">
+                            <div class="tab-content">
+                                <h5>Python</h5>
+                                <code class="code-snippet">def encontrar_mayor(numeros):
+    mayor = numeros[0]
+    for num in numeros:
+        if num > mayor:
+            mayor = num
+    return mayor</code>
+                            </div>
+                            <div class="tab-content">
+                                <h5>JavaScript</h5>
+                                <code class="code-snippet">function encontrarMayor(numeros) {
+    let mayor = numeros[0];
+    for (let num of numeros) {
+        if (num > mayor) {
+            mayor = num;
+        }
+    }
+    return mayor;
+}</code>
+                            </div>
+                            <div class="tab-content">
+                                <h5>Java</h5>
+                                <code class="code-snippet">public static int encontrarMayor(int[] numeros) {
+    int mayor = numeros[0];
+    for (int num : numeros) {
+        if (num > mayor) {
+            mayor = num;
+        }
+    }
+    return mayor;
+}</code>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="content-block">
+                    <h3>Complejidad: Lo Importante Siempre</h3>
+                    <p>No solo importa que tu código funcione, importa HOW WELL funciona.</p>
+                    <div class="complexity-box">
+                        <h4>Dos Métricas Fundamentales</h4>
+                        <div class="metric">
+                            <strong>⏱️ Complejidad Temporal:</strong> ¿Cuánto tiempo tarda tu código?
+                        </div>
+                        <div class="metric">
+                            <strong>💾 Complejidad Espacial:</strong> ¿Cuánta memoria usa tu código?
+                        </div>
+                    </div>
+                    <div class="highlight-box">
+                        <strong>Realidad profesional:</strong> Un programa que funciona pero es lento o consume mucha memoria no es útil. Optimización es profesionalismo.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MÓDULO 6: PRINCIPIOS PROFESIONALES -->
+        <section class="module alternate" id="modulo6">
+            <div class="container">
+                <div class="module-header">
+                    <span class="module-number">06</span>
+                    <h2>Principios Profesionales</h2>
+                </div>
+
+                <div class="content-block">
+                    <h3>Limpieza y Legibilidad del Código</h3>
+                    <p>Tu código será leído 100 veces más de lo que será escrito. Otros programadores (o tú en 6 meses) deben entenderlo inmediatamente.</p>
+
+                    <div class="principle-comparison">
+                        <div class="bad-example">
+                            <h4>❌ Código Difícil de Leer</h4>
+                            <code class="code-snippet">def f(x):
+    return sum([i for i in range(x) if i%2==0])
+
+a=10
+b=f(a)
+print(b)</code>
+                        </div>
+                        <div class="good-example">
+                            <h4>✅ Código Profesional</h4>
+                            <code class="code-snippet">def sumar_numeros_pares(numero_maximo):
+    numeros_pares = [
+        numero for numero in range(numero_maximo) 
+        if numero % 2 == 0
+    ]
+    return sum(numeros_pares)
+
+limite = 10
+resultado = sumar_numeros_pares(limite)
+print(resultado)</code>
+                        </div>
+                    </div>
+
+                    <div class="principles-list">
+                        <h4>Reglas de Oro</h4>
+                        <ul>
+                            <li><strong>Nombres descriptivos:</strong> <code>edad_usuario</code> no <code>x</code></li>
+                            <li><strong>Comentarios estratégicos:</strong> Explica el POR QUÉ, no el QUÉ</li>
+                            <li><strong>Funciones pequeñas:</strong> Si supera 20 líneas, divide</li>
+                            <li><strong>DRY (Don't Repeat Yourself):</strong> Si repites código 2 veces, crea una función</li>
+                            <li><strong>Indentación consistente:</strong> No deja dudas sobre bloques</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="content-block">
+                    <h3>Depuración: El Arte de Encontrar Errores</h3>
+                    <p>Todos los programas tienen bugs. La diferencia es que los profesionales saben cómo encontrarlos y repararlos sistemáticamente.</p>
+
+                    <div class="debugging-process">
+                        <div class="debug-step">
+                            <h4>1. Reproducir el Error</h4>
+                            <p>¿Cuándo exactamente ocurre? ¿Con qué datos? Sé específico.</p>
+                        </div>
+                        <div class="debug-step">
+                            <h4>2. Aislar el Problema</h4>
+                            <p>Reduce el código hasta encontrar la parte problemática.</p>
+                        </div>
+                        <div class="debug-step">
+                            <h4>3. Hipótesis</h4>
+                            <p>¿Cuál crees que es la causa? Forma una hipótesis.</p>
+                        </div>
+                        <div class="debug-step">
+                            <h4>4. Prueba la Hipótesis</h4>
+                            <p>Usa logs, breakpoints o mensajes para verificar tu teoría.</p>
+                        </div>
+                        <div class="debug-step">
+                            <h4>5. Implementa la Solución</h4>
+                            <p>Arregla el problema y verifica que funcionó.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="content-block">
+                    <h3>Control de Versiones: Git es No Negociable</h3>
+                    <p>Git es el estándar profesional para rastrear cambios en el código. No es opcional, es obligatorio en cualquier equipo profesional.</p>
+
+                    <div class="git-basics">
+                        <h4>Comandos Esenciales</h4>
+                        <code class="code-snippet">git init                    # Inicializar repositorio
+git add archivo.py          # Preparar cambios
+git commit -m "Mensaje"     # Guardar cambios
+git push                    # Enviar al servidor
+git pull                    # Traer cambios
+git branch                  # Ver ramas
+git merge                   # Combinar ramas</code>
+                    </div>
+
+                    <div class="highlight-box">
+                        <strong>Práctica:</strong> Cada commit debe ser una unidad lógica completa. Si tu mensaje dice "Arreglé cosas variadas", hiciste algo mal.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MÓDULO 7: CONCEPTOS AVANZADOS -->
+        <section class="module" id="modulo7">
+            <div class="container">
+                <div class="module-header">
+                    <span class="module-number">07</span>
+                    <h2>Conceptos Avanzados Fundamentales</h2>
+                </div>
+
+                <div class="content-block">
+                    <h3>Recursión: Funciones que se Llaman a Sí Mismas</h3>
+                    <p>Una función recursiva es aquella que se llama a sí misma con un problema más pequeño hasta llegar a un caso base.</p>
+
+                    <div class="recursion-example">
+                        <h4>Ejemplo: Factorial</h4>
+                        <code class="code-snippet">función factorial(n) {
+    // CASO BASE - Sin esto, recursión infinita
+    si (n == 0 O n == 1) {
+        devolver 1
+    }
+    
+    // CASO RECURSIVO - El problema se hace más pequeño
+    devolver n * factorial(n - 1)
+}
+
+// 5! = 5 * 4 * 3 * 2 * 1 = 120
+resultado = factorial(5)</code>
+                    </div>
+
+                    <div class="highlight-box">
+                        <strong>⚠️ Crítico:</strong> SIEMPRE necesitas un "caso base" que detenga la recursión. Sin él, tendrás un error de desbordamiento de pila.
+                    </div>
+                </div>
+
+                <div class="content-block">
+                    <h3>Funciones de Orden Superior</h3>
+                    <p>Son funciones que reciben otras funciones como parámetros o devuelven funciones. Herramientas poderosas para código flexible.</p>
+
+                    <div class="higher-order-example">
+                        <h4>Ejemplo: Aplicar una Función a Cada Elemento</h4>
+                        <code class="code-snippet">función aplicarAValores(funccion, valores) {
+    resultados = []
+    para cada valor en valores {
+        resultados.agregar(funccion(valor))
+    }
+    devolver resultados
+}
+
+// Función que multiplica por 2
+función duplicar(numero) {
+    devolver numero * 2
+}
+
+numeros = [1, 2, 3, 4, 5]
+resultado = aplicarAValores(duplicar, numeros)
+// resultado = [2, 4, 6, 8, 10]</code>
+                    </div>
+                </div>
+
+                <div class="content-block">
+                    <h3>Manejo de Errores: Ser Preparado para lo Inesperado</h3>
+                    <p>El código profesional no solo funciona cuando todo va bien. Anticipa y maneja errores gracefully.</p>
+
+                    <div class="error-handling">
+                        <h4>Estructura Try-Catch</h4>
+                        <code class="code-snippet">intenta {
+    // Código que podría fallar
+    numero = convertir_a_numero("abc")
+    resultado = 100 / numero
+} atrapar (error) {
+    // Qué hacer si hay error
+    mostrar("Error: " + error)
+    mostrar("Por favor, ingresa un número válido")
+}</code>
+                    </div>
+
+                    <div class="error-practices">
+                        <h4>Mejores Prácticas</h4>
+                        <ul>
+                            <li>Valida entrada del usuario SIEMPRE</li>
+                            <li>Usa mensajes de error descriptivos</li>
+                            <li>Log de errores para debugging posterior</li>
+                            <li>Proporciona alternativas al usuario cuando algo falla</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MÓDULO 8: PARADIGMAS -->
+        <section class="module alternate" id="modulo8">
+            <div class="container">
+                <div class="module-header">
+                    <span class="module-number">08</span>
+                    <h2>Paradigmas de Programación</h2>
+                </div>
+
+                <div class="content-block">
+                    <h3>Los Tres Paradigmas Principales</h3>
+                    <p>Existen diferentes formas de pensar sobre cómo estructurar código. Los principales son:</p>
+
+                    <div class="paradigm-cards">
+                        <div class="paradigm-card">
+                            <h4>🔄 Programación Procedural</h4>
+                            <p><strong>Idea:</strong> Pasos, instrucciones, funciones.</p>
+                            <p><strong>Lenguajes:</strong> C, Pascal, BASIC</p>
+                            <p><strong>Cuándo usar:</strong> Scripts simples, automatización</p>
+                            <code class="code-snippet">pasos = [paso1, paso2, paso3]
+ejecutar(pasos)</code>
+                        </div>
+
+                        <div class="paradigm-card">
+                            <h4>📦 Programación Orientada a Objetos (OOP)</h4>
+                            <p><strong>Idea:</strong> Agrupar datos y comportamiento en objetos.</p>
+                            <p><strong>Lenguajes:</strong> Java, C++, Python, C#</p>
+                            <p><strong>Cuándo usar:</strong> Aplicaciones grandes y complejas</p>
+                            <code class="code-snippet">clase Perro {
+    nombre
+    función ladrar() { }
+}
+perro = new Perro()</code>
+                        </div>
+
+                        <div class="paradigm-card">
+                            <h4>⚡ Programación Funcional</h4>
+                            <p><strong>Idea:</strong> Funciones puras, evitar estado mutable.</p>
+                            <p><strong>Lenguajes:</strong> Haskell, Lisp, JavaScript (multi-paradigma)</p>
+                            <p><strong>Cuándo usar:</strong> Procesamiento de datos, transformaciones</p>
+                            <code class="code-snippet">resultado = numeros
+  .filtrar(x => x > 5)
+  .mapear(x => x * 2)</code>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="content-block">
+                    <h3>Introducción a Programación Orientada a Objetos</h3>
+                    <p>OOP es fundamental en programación profesional moderna. Agrupa datos (propiedades) con funciones (métodos) en objetos.</p>
+
+                    <div class="oop-concepts">
+                        <h4>Los Pilares de OOP</h4>
+                        <div class="pillar">
+                            <h5>🏗️ Encapsulación</h5>
+                            <p>Esconder detalles internos, exponer solo lo necesario.</p>
+                        </div>
+                        <div class="pillar">
+                            <h5>🧬 Herencia</h5>
+                            <p>Las clases pueden heredar propiedades de clases padre.</p>
+                        </div>
+                        <div class="pillar">
+                            <h5>🔀 Polimorfismo</h5>
+                            <p>El mismo método se comporta diferente según el objeto.</p>
+                        </div>
+                        <div class="pillar">
+                            <h5>🎯 Abstracción</h5>
+                            <p>Representa conceptos del mundo real como objetos en código.</p>
+                        </div>
+                    </div>
+
+                    <div class="oop-example">
+                        <h4>Ejemplo Simple: Clase Banco</h4>
+                        <code class="code-snippet">clase CuentaBancaria {
+    propiedades:
+        titular
+        saldo
+    
+    método depositar(cantidad) {
+        si (cantidad > 0) {
+            saldo = saldo + cantidad
+        }
+    }
+    
+    método retirar(cantidad) {
+        si (cantidad > 0 Y cantidad <= saldo) {
+            saldo = saldo - cantidad
+        }
+    }
+    
+    método obtenerSaldo() {
+        devolver saldo
+    }
+}
+
+// Usar la clase
+miCuenta = new CuentaBancaria()
+miCuenta.depositar(1000)
+miCuenta.retirar(200)
+mostrar(miCuenta.obtenerSaldo())  // 800</code>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MÓDULO 9: RECURSOS Y PRÓXIMOS PASOS -->
+        <section class="module" id="recursos">
+            <div class="container">
+                <div class="module-header">
+                    <span class="module-number">09</span>
+                    <h2>Recursos y Próximos Pasos</h2>
+                </div>
+
+                <div class="content-block">
+                    <h3>Has Aprendido los Fundamentos. ¿Ahora Qué?</h3>
+                    <p>Ahora que entiendes la lógica universal de la programación, puedes aprender cualquier lenguaje. La curva de aprendizaje será mucho menor.</p>
+
+                    <div class="learning-path">
+                        <h4>Ruta de Aprendizaje Sugerida</h4>
+                        <div class="path-step">
+                            <span class="path-number">1</span>
+                            <h5>Elige un Lenguaje</h5>
+                            <p><strong>Recomendación principiantes:</strong> Python (sintaxis clara), JavaScript (web), o Java (industria).</p>
+                        </div>
+                        <div class="path-step">
+                            <span class="path-number">2</span>
+                            <h5>Aprende la Sintaxis</h5>
+                            <p>¿Cómo escribir las estructuras en TU lenguaje específico?</p>
+                        </div>
+                        <div class="path-step">
+                            <span class="path-number">3</span>
+                            <h5>Practica Haciendo Proyectos</h5>
+                            <p>No leas solo. ESCRIBE código. Mucho código. Desde lo simple a lo complejo.</p>
+                        </div>
+                        <div class="path-step">
+                            <span class="path-number">4</span>
+                            <h5>Aprende un Framework</h5>
+                            <p>Herramientas que aceleran desarrollo. Ej: React (web), Django (web), Spring (java).</p>
+                        </div>
+                        <div class="path-step">
+                            <span class="path-number">5</span>
+                            <h5>Especialización</h5>
+                            <p>Backend, Frontend, Mobile, Data Science... Elige tu rama.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="content-block">
+                    <h3>Lenguajes Recomendados por Área</h3>
+                    <div class="languages-table">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Área</th>
+                                    <th>Lenguajes Principales</th>
+                                    <th>Por qué</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Web Frontend</strong></td>
+                                    <td>JavaScript, TypeScript</td>
+                                    <td>Obligatorios para navegador web</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Web Backend</strong></td>
+                                    <td>Python, Node.js, Java, C#</td>
+                                    <td>Servidores, bases de datos, APIs</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Data Science</strong></td>
+                                    <td>Python, R</td>
+                                    <td>Librerías especializadas</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Mobile iOS</strong></td>
+                                    <td>Swift</td>
+                                    <td>Oficial para Apple</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Mobile Android</strong></td>
+                                    <td>Kotlin, Java</td>
+                                    <td>Plataforma oficial</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Sistemas</strong></td>
+                                    <td>C, C++, Rust</td>
+                                    <td>Rendimiento y control</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="content-block">
+                    <h3>El Viaje de un Programador</h3>
+                    <div class="journey">
+                        <div class="journey-phase">
+                            <h4>Fase 1: Principiante (0-3 meses)</h4>
+                            <p>Aprendes sintaxis, haces programas simples, entiendes que funciona.</p>
+                        </div>
+                        <div class="journey-phase">
+                            <h4>Fase 2: Intermedio (3-12 meses)</h4>
+                            <p>Haces proyectos funcionales, aprendes frameworks, comienzas a ver patrones.</p>
+                        </div>
+                        <div class="journey-phase">
+                            <h4>Fase 3: Avanzado (1-3 años)</h4>
+                            <p>Entiendes arquitectura, escribes código escalable, enseñas a otros.</p>
+                        </div>
+                        <div class="journey-phase">
+                            <h4>Fase 4: Experto (3+ años)</h4>
+                            <p>Reconoces patrones complejos, tomas decisiones arquitectónicas, liderizas proyectos.</p>
+                        </div>
+                    </div>
+
+                    <div class="highlight-box">
+                        <strong>Verdad importante:</strong> Nadie nace sabiendo programar. Todos empezamos con "Hola Mundo". La diferencia es la persistencia.
+                    </div>
+                </div>
+
+                <div class="content-block">
+                    <h3>Consejos Finales</h3>
+                    <div class="final-tips">
+                        <div class="tip">
+                            <h4>💪 Escribe Mucho Código</h4>
+                            <p>La teoría sin práctica es inútil. Resuelve problemas, comete errores, aprende de ellos.</p>
+                        </div>
+                        <div class="tip">
+                            <h4>📚 Lee Código de Otros</h4>
+                            <p>Open source es tu universidad. Ve cómo escriben código profesionales.</p>
+                        </div>
+                        <div class="tip">
+                            <h4>🐛 Embraced Errores</h4>
+                            <p>Cada error es una lección. Los errores más difíciles enseñan lo más valioso.</p>
+                        </div>
+                        <div class="tip">
+                            <h4>🤝 Colabora con Otros</h4>
+                            <p>Trabajar en equipo es esencial. Aprende a comunicar y revisar código.</p>
+                        </div>
+                        <div class="tip">
+                            <h4>🎯 Proyectos Reales</h4>
+                            <p>No hagas ejercicios abstractos. Construye algo que USE alguien.</p>
+                        </div>
+                        <div class="tip">
+                            <h4>♻️ Nunca Dejes de Aprender</h4>
+                            <p>La tecnología cambia constantemente. El aprendizaje continuo no es opción, es necesidad.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA FINAL -->
+        <section class="cta-final">
+            <div class="container">
+                <h2>Estás Listo para Comenzar</h2>
+                <p>Tienes todo el conocimiento fundamental. Ahora necesitas escribir código. Mucho código.</p>
+                <p>Tu próximo paso: Abre un editor, elige un lenguaje, y comienza a escribir.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; <span id="year"></span> Fundamentos de Programación. Todos los derechos reservados.</p>
+                <p>Creado por <a href="https://maat444.github.io/divheadstudio/" target="_blank" rel="noopener noreferrer">DivHead</a> en colaboración con <a href="https://github.com/maat444" target="_blank" rel="noopener noreferrer">Maat444</a> en GitHub</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/script.js"></script>
+</body>
+</html>

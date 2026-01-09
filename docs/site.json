@@ -1,0 +1,20 @@
+{
+  "name": "fundamentos-programacion",
+  "version": "1.0.0",
+  "description": "Documentación web profesional sobre fundamentos de programación",
+  "main": "index.html",
+  "author": "DivHead & Maat444",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/DivHead/fundamentosp.git"
+  },
+  "keywords": [
+    "programacion",
+    "fundamentos",
+    "educacion",
+    "javascript",
+    "html",
+    "css"
+  ]
+}

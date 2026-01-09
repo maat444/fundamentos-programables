@@ -1,0 +1,19 @@
+# Configuración para Jekyll (GitHub Pages)
+# Mantener todos los archivos tal cual están
+
+exclude:
+  - .gitignore
+  - LICENSE
+  - README.md
+  - node_modules
+  - .git
+
+include:
+  - .well-known
+
+collections:
+  posts:
+    output: false
+
+# Para usar estilos CSS personalizados sin Jekyll
+theme: null
