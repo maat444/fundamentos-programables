@@ -911,15 +911,19 @@ tbody tr:last-child td {
 @media (max-width: 768px) {
     .data-types-table,
     .languages-table,
+    .table-scroll,
     table {
-        overflow-x: hidden;
+        overflow-x: auto;
+        overflow-y: hidden;
         display: block;
+        -webkit-overflow-scrolling: touch;
     }
 
     table {
         display: table;
         font-size: 0.85rem;
         width: 100%;
+        min-width: 100%;
         max-width: 100%;
     }
 
@@ -931,52 +935,52 @@ tbody tr:last-child td {
 }
 
 @media (max-width: 480px) {
+    .data-types-table,
+    .languages-table,
+    .table-scroll {
+        overflow-x: auto;
+        overflow-y: hidden;
+        -webkit-overflow-scrolling: touch;
+        padding: 0;
+        font-size: 0.75rem;
+    }
+
+    .data-types-table table,
+    .languages-table table,
+    .table-scroll table,
     table {
-        font-size: 0.7rem;
-        margin: 1rem 0;
+        display: table;
+        width: max-content;
+        min-width: 100%;
+        font-size: 0.75rem;
+        white-space: nowrap;
+        overflow-wrap: normal;
     }
 
     th, td {
-        padding: 0.5rem;
-        font-size: 0.7rem;
-        max-width: 80px;
+        padding: 0.6rem;
+        font-size: 0.75rem;
+        max-width: none;
+        text-align: left;
     }
 
     thead {
-        display: block;
-        clip: rect(0 0 0 0);
-        clip-path: inset(50%);
-        height: 1px;
-        overflow: hidden;
-        position: absolute;
-        white-space: nowrap;
-        width: 1px;
+        display: table-header-group;
     }
 
     tr {
-        display: block;
-        margin-bottom: 1rem;
-        border: 1px solid var(--border-color);
-        border-radius: 4px;
-        padding: 0.5rem;
+        display: table-row;
     }
 
     td {
-        display: block;
-        padding-left: 50%;
-        position: relative;
-        text-align: left;
-        border: none;
-        padding-bottom: 0.5rem;
+        display: table-cell;
+        position: static;
+        padding-left: 0.6rem;
+        border: 1px solid var(--border-color);
     }
 
     td:before {
-        content: attr(data-label);
-        position: absolute;
-        left: 0.5rem;
-        font-weight: 600;
-        color: var(--primary-color);
-        width: 45%;
+        content: none;
     }
 }
 
